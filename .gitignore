@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# JARVIS runtime artifacts
+jarvis_siem.log
+incident_triage_*.txt
+
+# Vosk model (large, downloaded separately)
+model/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/

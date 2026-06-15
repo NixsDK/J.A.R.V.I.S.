@@ -1,0 +1,13 @@
+psutil==6.1.0
+requests==2.32.3
+python-dotenv==1.0.1
+
+# Web UI backend (optional - only needed for server.py + frontend)
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+
+# Voice engine (optional - only needed for the microphone feature)
+vosk==0.3.45
+pyaudio==0.2.14
+pyttsx3==2.90
